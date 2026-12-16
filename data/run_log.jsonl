@@ -206,3 +206,5 @@
 {"ts": "2026-12-15T11:26:56+00:00", "live": 42, "new": 0, "total_known": 787, "scottsdale_agendas_parsed": 0, "new_venues": 0, "errors": ["district 3: parsed 0 records (page format changed?)"], "secs": 1.0}
 {"ts": "2026-12-16T06:58:55+00:00", "live": 43, "new": 1, "total_known": 792, "scottsdale_agendas_parsed": 0, "new_venues": 1, "errors": [], "secs": 3.3}
 {"ts": "2026-12-16T06:58:58+00:00", "live": 43, "new": 0, "total_known": 792, "scottsdale_agendas_parsed": 0, "new_venues": 0, "errors": [], "secs": 1.0}
+{"ts": "2026-12-16T22:12:37+00:00", "live": 43, "new": 2, "total_known": 804, "scottsdale_agendas_parsed": 0, "new_venues": 1, "errors": [], "secs": 3.7}
+{"ts": "2026-12-16T22:12:40+00:00", "live": 43, "new": 0, "total_known": 804, "scottsdale_agendas_parsed": 0, "new_venues": 0, "errors": [], "secs": 2.2}

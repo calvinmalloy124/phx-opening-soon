@@ -208,3 +208,5 @@
 {"ts": "2026-12-16T06:58:58+00:00", "live": 43, "new": 0, "total_known": 792, "scottsdale_agendas_parsed": 0, "new_venues": 0, "errors": [], "secs": 1.0}
 {"ts": "2026-12-16T22:12:37+00:00", "live": 43, "new": 2, "total_known": 804, "scottsdale_agendas_parsed": 0, "new_venues": 1, "errors": [], "secs": 3.7}
 {"ts": "2026-12-16T22:12:40+00:00", "live": 43, "new": 0, "total_known": 804, "scottsdale_agendas_parsed": 0, "new_venues": 0, "errors": [], "secs": 2.2}
+{"ts": "2026-12-17T19:00:29+00:00", "live": 46, "new": 3, "total_known": 809, "scottsdale_agendas_parsed": 0, "new_venues": 1, "errors": [], "secs": 4.1}
+{"ts": "2026-12-17T19:00:33+00:00", "live": 46, "new": 0, "total_known": 809, "scottsdale_agendas_parsed": 0, "new_venues": 0, "errors": [], "secs": 3.0}

@@ -232,3 +232,5 @@
 {"ts": "2026-12-27T18:52:25+00:00", "live": 45, "new": 0, "total_known": 842, "scottsdale_agendas_parsed": 0, "new_venues": 0, "errors": ["district 8: parsed 0 records (page format changed?)"], "secs": 2.1}
 {"ts": "2026-12-28T23:49:39+00:00", "live": 45, "new": 0, "total_known": 842, "scottsdale_agendas_parsed": 0, "new_venues": 0, "errors": ["district 8: parsed 0 records (page format changed?)"], "secs": 4.2}
 {"ts": "2026-12-28T23:49:43+00:00", "live": 45, "new": 0, "total_known": 842, "scottsdale_agendas_parsed": 0, "new_venues": 0, "errors": ["district 8: parsed 0 records (page format changed?)"], "secs": 1.9}
+{"ts": "2026-12-29T21:12:35+00:00", "live": 42, "new": 0, "total_known": 848, "scottsdale_agendas_parsed": 0, "new_venues": 0, "errors": ["district 2: parsed 0 records (page format changed?)", "district 8: parsed 0 records (page format changed?)"], "secs": 3.3}
+{"ts": "2026-12-29T21:12:38+00:00", "live": 42, "new": 0, "total_known": 848, "scottsdale_agendas_parsed": 0, "new_venues": 0, "errors": ["district 2: parsed 0 records (page format changed?)", "district 8: parsed 0 records (page format changed?)"], "secs": 1.9}
